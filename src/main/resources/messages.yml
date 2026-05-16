@@ -1,0 +1,15 @@
+prefix: "<gradient:#4FC3F7:#7E57C2><bold>Blueprint</bold></gradient> <dark_gray>»</dark_gray> "
+
+messages:
+  no-permission: "<red>You do not have permission to do that."
+  player-only: "<red>Only players can use this command."
+  unknown-command: "<red>Unknown subcommand. Use <white>/blueprint help</white>."
+  reload-success: "<green>Configuration and messages reloaded successfully."
+  version: "<gray>Running <aqua>MinecraftPluginBlueprint</aqua> version <white>{version}</white>."
+  help:
+    - "<gray>Available commands:"
+    - "<aqua>/blueprint help</aqua> <dark_gray>-</dark_gray> <white>Shows this menu."
+    - "<aqua>/blueprint version</aqua> <dark_gray>-</dark_gray> <white>Shows plugin version."
+    - "<aqua>/blueprint reload</aqua> <dark_gray>-</dark_gray> <white>Reloads config and messages."
+  join-example: "<gray>Welcome, <aqua>{player}</aqua><gray>! This is an example listener message."
+  broadcast-example: "<gray>This is an example scheduled broadcast from the blueprint."
